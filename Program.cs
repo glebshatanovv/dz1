@@ -3,28 +3,9 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Введите певрое число:");
-        double a = Convert.ToInt32(Console.ReadLine());
-        Console.WriteLine("Введите второе число:");
-        double b = Convert.ToInt32(Console.ReadLine());
-        Console.WriteLine("Введите третье число:");
-        double c = Convert.ToInt32(Console.ReadLine());
-        double a1 = a;
-        double b1 = b;  
-        double c1 = c;
-        //a
-        Console.WriteLine("Способ а)");
-        double d = b;
-        b = c;
-        c = a;
-        a = d;
-        Console.WriteLine($"Новые числа: {a}, {b}, {c}");
-        //b
-        Console.WriteLine("Способ б)");
-        double d1 = b1;
-        b1 = a1;
-        a1 = c1;
-        c1 = d1;
-        Console.WriteLine($"Новые числа: {a1}, {b1}, {c1}");
+        int n = 143249; // секунды
+        Console.WriteLine($"полных часов прошло с начала суток: {(n/3600)%24}");
+        Console.WriteLine($"полных минут прошло с начала очередного часа: {(n/60)%60}" );
+        Console.WriteLine($"полных секунд прошло с начала очередной минуты: {(n%60)}");
     }
 }
