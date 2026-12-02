@@ -1,14 +1,13 @@
 ﻿using System;
+using System.Collections.Concurrent;
 
 class Program
 {
     static void Main(string[] args)
     {
-        Random rnd = new Random();
-        for (int i = 0; i < 4; i++)
-        {
-            int number =  rnd.Next(1, 101);
-            Console.WriteLine(number);
-        }
+        Console.WriteLine("Введите число:");
+        int number = Convert.ToInt32(Console.ReadLine());
+        int result = number + 10 ;
+        Console.WriteLine(result);
     }
 }
